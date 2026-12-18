@@ -15,3 +15,13 @@ checkpoints/
 *.bin
 *.safetensors
 test.wav
+
+# never push models
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.safetensors
+*.ckpt
