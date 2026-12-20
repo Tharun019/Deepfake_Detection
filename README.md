@@ -68,14 +68,7 @@ publicly distributed until dataset licence terms are checked. The app loads:
 | Video | `models/video/vmae_ft_v1/best/` (`videomae-base-ft/`, `video_head_ft.pth`, `feature_norm_stats_facecrop.npz`) |
 | Audio | `checkpoints/wav2vec2_itw_ft_v1/epoch_3/` |
 
-Restore from the private backup zip (run inside the project folder, then verify checksums):
-
-```zsh
-unzip /path/to/DeepSentinel_models_2026-10-12.zip
-shasum -a 256 -c SHA256SUMS_models.txt
-```
-
-Every line must print `OK`. The image loader uses `strict=True` and fails loudly if weights are missing.
+The image loader uses `strict=True` and fails loudly if weights are missing.
 
 ## Run
 
